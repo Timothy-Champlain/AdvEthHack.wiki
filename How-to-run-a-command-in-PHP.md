@@ -1,0 +1,1 @@
+Echo exec(‘[command]’); to run a command in PHP
