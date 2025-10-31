@@ -2,7 +2,7 @@
 In the example, we SSHed into Rocky and set up an html server my making an index.html file (content of file irrelevant), and running it with `python3 -m http.server [port1]`. Make sure this is running for both the Forward and Reverse Tunnels
 
 ## Forward Tunnel
-In our local (Kali) host, we run `ssh -N -L 0.0.0.0:[port2]:[Rocky IP]:[port1]` [user]@[Rocky IP]`. For our rocky box, make sure you do [user]@[domain]@[Rocky IP]. -N is done to make sure we don't execute a remote command, and -L binds our local host address to the remote address. Make sure port2 is a high number too.
+In our local (Kali) host, we run `ssh -N -L 0.0.0.0:[port2]:[Rocky IP]:[port1] [user]@[Rocky IP]`. For our rocky box, make sure you do [user]@[domain]@[Rocky IP]. -N is done to make sure we don't execute a remote command, and -L binds our local host address to the remote address. Make sure port2 is a high number too.
 
 We can ensure this worked by running `curl http://127.0.0.1:[port2]`
 
